@@ -1,56 +1,67 @@
-<h1 align="center">Hi, I'm Marwan 👋🏾</h1>
+# Hi, I'm Marwan 👋🏾
 
-📍 Barcelona, Spain
+**Hands-on Engineering Manager | Software Architecture | Product Engineering**
 
-🗣️ French (native) · English (fluent)· Spanish (learning)
+📍 Barcelona, Spain  
+🗣️ French (native) · English (fluent) · Spanish (learning)  
+✉️ [Connect with me on LinkedIn](https://www.linkedin.com/in/marwan-el-boussarghini/)
 
-✉️ Reach me on [LinkedIn](https://www.linkedin.com/in/marwan-el-boussarghini)
+## About me
 
-<hr />
+Engineering Manager with 10+ years of experience in software development and 3+ years leading engineering teams across startups, financial services and SaaS scale-ups.
 
-Engineering Leader with 10+ years in software development and 3+ years leading teams in production environments.I build teams, make technical calls, and stay close enough to the code to know when things are about to break.
+I operate at the intersection of technology, product and people. My focus is on building scalable software, growing autonomous engineering teams and translating complex business challenges into pragmatic technical solutions.
 
-## Work philosophy
+I remain hands-on through software architecture, technical design, code reviews, prototyping and production troubleshooting.
 
-I focus on turning ambiguous product problems into scalable systems and teams that can run them effectively.
+## Engineering experience
 
-### Product first, details matter 🔎
+Throughout my career, I have worked on:
 
-I stay close to the product and the code. Good engineering decisions come from understanding real user problems, constraints, and trade-offs — not from abstractions or process for the sake of process.
+- Scaling and leading cross-functional product engineering teams.
+- Modernising frontend architectures through monorepos, micro-frontends and shared design systems.
+- Designing and evolving multi-tenant SaaS platforms.
+- Leading technical initiatives across financial services, mobile applications and customer data platforms.
+- Improving engineering delivery, developer experience and operational reliability.
+- Growing engineers through mentorship, ownership and technical leadership.
 
-### Ownership as a growth lever 🧑‍💻
+## Engineering philosophy
 
-Engineers fully own what they build: design, delivery, and operations. Clear ownership creates better systems, stronger engineers, and faster learning loops.
+### 🎯 Product-driven engineering
 
-### Built to scale (systems and teams) 📈
+Technology is a means to solve business and customer problems. I favour pragmatic solutions that balance delivery speed, software quality and long-term maintainability.
 
-I favor architectures, ownership models, and decision frameworks that scale with people and complexity. Clear boundaries, explicit responsibilities, and simple rules beat centralized control.
+### 🧑‍💻 Ownership and autonomy
 
-### Still hands-on with 💻
+Engineers should own what they build, from design and implementation to deployment and operations. My role as a manager is to provide context, remove obstacles and create the conditions for people to succeed.
 
-- Architecture reviews and technical AdRs
-- Unblocking complex technical or organizational issues
-- Production incidents and post-mortems
-- Code reviews when possible
+### 🏗️ Architecture as an enabler
 
-## Technologies
+Good software architecture should reduce complexity and enable teams to move independently. I advocate for clear domain boundaries, explicit responsibilities and evolutionary architecture over premature abstraction.
 
-I’m an Engineering Manager who stays hands-on. I don’t code full-time anymore, but I stay close to the stack to make technical decisions, review critical paths, and unblock teams when things get complex.
+### 📈 Continuous improvement
 
-Most of this experience comes from building and running production systems with real traffic and real constraints. Over the last few years, I’ve focused heavily on TypeScript and JavaScript, strengthening my understanding of software architecture, system boundaries, and scalability — both technical and organizational.
+Engineering excellence is built through short feedback loops, meaningful metrics, automation and continuous learning. Processes should empower engineers rather than constrain them.
 
-Here is a glimpse of the technologies I’ve actively worked with:
+### 🔍 Leading with technical depth
 
-![typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white)
-![nextjs](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=fff&style=for-the-badge)
-![expressjs](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![nx](https://img.shields.io/badge/workspace-143157?style=for-the-badge&logo=NX&logoColor=white)
-![react](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![mysql](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![aws](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![gcp](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+I believe engineering leaders should remain technically credible. Understanding the code, architecture and production environment enables better decisions, more effective guidance and stronger collaboration with engineers.
+
+## Technical expertise
+
+| Domain | Technologies and practices |
+|---|---|
+| Languages | TypeScript, JavaScript, Python |
+| Frontend | React, Next.js, Redux |
+| Backend | Node.js, Express, Django |
+| Data | SQL, MySQL |
+| Cloud | AWS, Google Cloud |
+| Architecture | Domain-Driven Design, Monorepos, Micro-frontends, Multi-tenant SaaS |
+| Engineering practices | CI/CD, Automated Testing, Architecture Decision Records, Code Reviews |
+| Leadership | Team development, Engineering strategy, Kanban, Technical ownership |
+
+## Let's connect
+
+I'm always interested in exchanging ideas about software architecture, engineering leadership, developer experience and building better products.
+
+[LinkedIn](https://www.linkedin.com/in/marwan-el-boussarghini/) · [GitHub](https://github.com/MarwanEB)
